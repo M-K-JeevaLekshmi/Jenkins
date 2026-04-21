@@ -1,1 +1,42 @@
-hi how are you
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 Redirect to login if not logged in -->
+<script>
+if(localStorage.getItem("loggedIn") !== "true"){
+  window.location.href = "login.html";
+}
+</script>
+
+<div class="box" id="quizBox">
+  <h2>🎯 DevOps Quiz</h2>
+  <p id="timer">Time: 60</p>
+
+  <div class="progress">
+    <div class="progress-bar" id="bar"></div>
+  </div>
+
+  <h3 id="question"></h3>
+
+  <input type="radio" id="a0" name="ans" value="0"><label for="a0" id="o0"></label>
+  <input type="radio" id="a1" name="ans" value="1"><label for="a1" id="o1"></label>
+  <input type="radio" id="a2" name="ans" value="2"><label for="a2" id="o2"></label>
+  <input type="radio" id="a3" name="ans" value="3"><label for="a3" id="o3"></label>
+
+  <button onclick="next()">Next</button>
+</div>
+
+<script src="script.js"></script>
+<script>
+if(localStorage.getItem("loggedIn") !== "true"){
+  window.location.href = "login.html";
+}
+</script>
+</body>
+</html>
